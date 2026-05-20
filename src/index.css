@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply bg-background text-textMain font-sans;
+    margin: 0;
+    min-height: 100vh;
+  }
+}
+
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-border rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-textMuted;
+}
+
+
+.prose {
+  @apply text-textMain;
+}
+.prose p {
+  @apply mb-4 leading-relaxed;
+}
+.prose h1, .prose h2, .prose h3 {
+  @apply font-serif text-primary font-semibold mb-3 mt-6;
+}
+.prose h1 { @apply text-2xl; }
+.prose h2 { @apply text-xl; }
+.prose h3 { @apply text-lg; }
+.prose ul, .prose ol {
+  @apply mb-4 ml-6 space-y-2;
+}
+.prose ul { @apply list-disc; }
+.prose ol { @apply list-decimal; }
+.prose strong {
+  @apply text-primaryHover font-semibold;
+}
+.prose em {
+  @apply italic;
+}
+.prose blockquote {
+  @apply border-l-4 border-primary pl-4 py-1 italic bg-card/50 my-4;
+}
+.prose code {
+  @apply bg-card px-1.5 py-0.5 rounded text-sm text-primaryHover font-mono;
+}
+.prose pre {
+  @apply bg-card p-4 rounded-lg overflow-x-auto mb-4 border border-border;
+}
+.prose pre code {
+  @apply bg-transparent p-0 text-textMain;
+}
